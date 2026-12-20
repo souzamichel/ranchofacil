@@ -137,4 +137,11 @@ Prints extraídos da aplicação publicada:
 - Ajustes de conteúdo e identidade visual durante a construção no Lovable.
 - Remoção do `.env` do versionamento e criação do `.env.example`.
 - Push para o `main` sincronizado com o Lovable.
-- A definir: troca do número fictício do WhatsApp, tratamento de erro no envio de e-mail, ajuste de contraste e alinhamento dos kits.
+- Número fictício de WhatsApp documentado como decisão de protótipo.
+
+## 🔮 Melhorias Futuras (opcionais)
+
+- Tratamento de erro no envio de e-mail.
+- Ajuste de contraste dos planos.
+- Alinhamento do documento de kits ao código.
+- Renomeação do pacote para `ranchofacil`.
