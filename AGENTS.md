@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture
+- Use TanStack Start server functions for app operations and `src/routes/api/public/` only for signed webhooks and protected scheduled callbacks; this matches the deployed Worker runtime.
+- Keep administrator roles in `user_roles` and authorize with `has_role`; separating roles from profiles prevents privilege escalation.
+- Store operational records and uploaded avatars in Lovable Cloud; customer and lead data must remain private behind RLS.
