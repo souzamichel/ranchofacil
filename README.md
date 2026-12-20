@@ -2,7 +2,7 @@
 
 > Projeto prático desenvolvido para o desafio da **DIO (Digital Innovation One)** com foco em validação de negócio usando IA como co-founder e construção de um **MVP funcional no Lovable**.
 
-> **Repositório:** [github.com/souzamichel/screenshot-to-scene-0300](https://github.com/souzamichel/screenshot-to-scene-0300)
+> **Repositório:** [github.com/souzamichel/ranchofacil](https://github.com/souzamichel/ranchofacil)
 
 ---
 
