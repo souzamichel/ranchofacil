@@ -56,7 +56,7 @@ Baseado nos dados do **Censo Demográfico 2022 (IBGE)**, considerando rancho mé
 Esta entrega é um **protótipo** para demonstrar o fluxo e os recursos do RanchoFácil, não um produto pronto para o usuário final.
 
 - **Real:** landing page, formulário de montagem do rancho, persistência no Lovable Cloud, tela de confirmação do pedido e login da área administrativa.
-- **Demonstração:** o envio para o WhatsApp usa um link de demonstração; a cotação nos mercados, o pagamento e a entrega continuam manuais, como previsto no escopo do MVP.
+- **Demonstração:** o envio para o WhatsApp usa um número fictício de demonstração; a cotação nos mercados, o pagamento e a entrega continuam manuais, como previsto no escopo do MVP. Em produção, o número será substituído pelo dedicado.
 - **Não implementado nesta entrega:** painel administrativo completo com as abas de Leads, Clientes, Entregas e Lembretes. O limite de créditos do Lovable impediu a implementação; a especificação está no mega prompt e o escopo está descrito em [`docs/04-decisoes-e-proximos-passos.md`](./docs/04-decisoes-e-proximos-passos.md).
 - **Fora de escopo:** integração com ERP de mercados, gateway de pagamento, WhatsApp API e validação com clientes reais.
 

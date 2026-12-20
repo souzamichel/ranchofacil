@@ -1,5 +1,7 @@
 import { z } from "zod";
 
+// Número fictício para demonstração do protótipo.
+// Em produção, substitua pelo número dedicado do WhatsApp Business.
 export const WHATSAPP_BUSINESS_NUMBER = "5545988887777";
 export const REMINDER_DELAY_DAYS = 25;
 
