@@ -356,7 +356,7 @@ export function QuoteForm({ plan, onPlanChange }: { plan: Plan; onPlanChange: (p
   );
 }
 
-function Field({ label, error, className, children }: { label: string; error?: string; className?: string; children: React.ReactNode }) {
+function Field({ label, error, className, children }: { label: string; error?: string | undefined; className?: string | undefined; children: React.ReactNode }) {
   const id = label === "Nome completo" ? "customerName" : label.startsWith("WhatsApp") ? "whatsapp" : "neighborhood";
   return (
     <div className={className}>

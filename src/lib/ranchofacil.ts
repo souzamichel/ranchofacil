@@ -125,7 +125,7 @@ export function buildQuoteWhatsappUrl(data: {
   neighborhood: string;
   plan: Plan;
   kit: Kit;
-  items: Array<{ productName: string; quantity: number; unit: string; notes?: string }>;
+  items: Array<{ productName: string; quantity: number; unit: string; notes?: string | undefined }>;
 }) {
   const lines = data.items.map(
     (item) =>
